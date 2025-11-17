@@ -1,0 +1,47 @@
+{
+  "collectionName": "components_highlight_project_highlights",
+  "info": {
+    "displayName": "Project Highlight"
+  },
+  "options": {},
+  "attributes": {
+    "type": {
+      "type": "enumeration",
+      "required": true,
+      "enum": [
+        "image",
+        "video",
+        "youtube",
+        "external-video"
+      ]
+    },
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "text"
+    },
+    "alt": {
+      "type": "string"
+    },
+    "videoId": {
+      "type": "string"
+    },
+    "thumbnail": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "src": {
+      "type": "string",
+      "required": true
+    }
+  },
+  "config": {}
+}

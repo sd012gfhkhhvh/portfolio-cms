@@ -1,0 +1,23 @@
+{
+  "kind": "singleType",
+  "collectionName": "post_headers",
+  "info": {
+    "singularName": "post-header",
+    "pluralName": "post-headers",
+    "displayName": "Post Header"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "text",
+      "required": true
+    }
+  }
+}

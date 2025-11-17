@@ -1,0 +1,45 @@
+{
+  "collectionName": "components_project_projects",
+  "info": {
+    "displayName": "project"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "string",
+      "required": true
+    },
+    "shortDescription": {
+      "type": "string",
+      "required": true
+    },
+    "logo": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "stack": {
+      "type": "text",
+      "required": true
+    },
+    "githubLink": {
+      "type": "string",
+      "required": true
+    },
+    "liveLink": {
+      "type": "string"
+    },
+    "highlights": {
+      "type": "component",
+      "component": "highlight.project-highlight",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}
