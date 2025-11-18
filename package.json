@@ -12,7 +12,14 @@
     "start": "strapi start",
     "strapi": "strapi",
     "upgrade": "npx @strapi/upgrade latest",
-    "upgrade:dry": "npx @strapi/upgrade latest --dry"
+    "upgrade:dry": "npx @strapi/upgrade latest --dry",
+    "data": "bash scripts/strapi-data.sh",
+    "data:export": "bash scripts/strapi-data.sh export",
+    "data:export:prod": "bash scripts/strapi-data.sh export --env .env.prod",
+    "data:import": "bash scripts/strapi-data.sh import",
+    "data:import:prod": "bash scripts/strapi-data.sh import --env .env.prod",
+    "data:sync": "bash scripts/strapi-data.sh sync --from .env --to .env.prod",
+    "data:sync:staging": "bash scripts/strapi-data.sh sync --from .env.staging --to .env.prod"
   },
   "dependencies": {
     "@strapi/plugin-cloud": "5.20.0",
